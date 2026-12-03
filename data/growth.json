@@ -189,11 +189,15 @@
           {
             "date": "2026-12-02",
             "value": 130
+          },
+          {
+            "date": "2026-12-03",
+            "value": 130
           }
         ],
         "total": 130,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       },
       "downloads": {
         "status": "ok",
@@ -354,10 +358,14 @@
           {
             "date": "2026-12-01",
             "value": 32
+          },
+          {
+            "date": "2026-12-02",
+            "value": 48
           }
         ],
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "dsh-agent-compare": {
@@ -492,16 +500,20 @@
           },
           {
             "date": "2026-12-02",
-            "value": 561
+            "value": 566
+          },
+          {
+            "date": "2026-12-03",
+            "value": 568
           }
         ],
-        "total": 561,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "total": 568,
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-01/dsh-agent-compare",
+        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-02/dsh-agent-compare",
         "points": [
           {
             "date": "2026-11-03",
@@ -618,10 +630,14 @@
           {
             "date": "2026-12-01",
             "value": 18793
+          },
+          {
+            "date": "2026-12-02",
+            "value": 11415
           }
         ],
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "dsh-bug-gps": {
@@ -757,11 +773,15 @@
           {
             "date": "2026-12-02",
             "value": 1
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1
           }
         ],
         "total": 1,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "skill-healthcheck": {
@@ -953,15 +973,19 @@
           {
             "date": "2026-12-02",
             "value": 1
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1
           }
         ],
         "total": 1,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-01/skill-healthcheck",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-02/skill-healthcheck",
         "points": [
           {
             "date": "2026-10-23",
@@ -1122,10 +1146,14 @@
           {
             "date": "2026-12-01",
             "value": 0
+          },
+          {
+            "date": "2026-12-02",
+            "value": 8
           }
         ],
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "unremember": {
@@ -1317,15 +1345,19 @@
           {
             "date": "2026-12-02",
             "value": 1
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1
           }
         ],
         "total": 1,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-01/unremember",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-02/unremember",
         "points": [
           {
             "date": "2026-10-23",
@@ -1486,10 +1518,14 @@
           {
             "date": "2026-12-01",
             "value": 0
+          },
+          {
+            "date": "2026-12-02",
+            "value": 5
           }
         ],
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "QGauss-AI": {
@@ -1653,11 +1689,15 @@
           {
             "date": "2026-12-02",
             "value": 2
+          },
+          {
+            "date": "2026-12-03",
+            "value": 2
           }
         ],
         "total": 2,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "xiangcunxiaozao": {
@@ -1877,11 +1917,15 @@
           {
             "date": "2026-12-02",
             "value": 1
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1
           }
         ],
         "total": 1,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "AirStudy": {
@@ -2017,11 +2061,15 @@
           {
             "date": "2026-12-02",
             "value": 1
+          },
+          {
+            "date": "2026-12-03",
+            "value": 1
           }
         ],
         "total": 1,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "lijiaqi-AI-Product-Manager": {
@@ -2213,11 +2261,15 @@
           {
             "date": "2026-12-02",
             "value": 0
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0
           }
         ],
         "total": 0,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "lobe-chat": {
@@ -3529,11 +3581,15 @@
           {
             "date": "2026-12-02",
             "value": 0
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0
           }
         ],
         "total": 0,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "coai": {
@@ -4733,11 +4789,15 @@
           {
             "date": "2026-12-02",
             "value": 0
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0
           }
         ],
         "total": 0,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     },
     "blob-service": {
@@ -5937,13 +5997,17 @@
           {
             "date": "2026-12-02",
             "value": 0
+          },
+          {
+            "date": "2026-12-03",
+            "value": 0
           }
         ],
         "total": 0,
-        "checked_at": "2026-12-02T11:47:36+00:00",
-        "last_success_at": "2026-12-02T11:47:36+00:00"
+        "checked_at": "2026-12-03T15:52:10+00:00",
+        "last_success_at": "2026-12-03T15:52:10+00:00"
       }
     }
   },
-  "generated_at": "2026-12-02T11:47:36+00:00"
+  "generated_at": "2026-12-03T15:52:10+00:00"
 }
