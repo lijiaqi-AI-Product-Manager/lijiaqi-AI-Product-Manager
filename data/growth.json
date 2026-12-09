@@ -406,10 +406,14 @@
           {
             "date": "2026-12-07",
             "value": 21
+          },
+          {
+            "date": "2026-12-08",
+            "value": 12
           }
         ],
-        "checked_at": "2026-12-08T02:58:19+00:00",
-        "last_success_at": "2026-12-08T02:58:19+00:00"
+        "checked_at": "2026-12-09T12:45:31+00:00",
+        "last_success_at": "2026-12-09T12:45:31+00:00"
       }
     },
     "dsh-agent-compare": {
@@ -581,7 +585,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-07/dsh-agent-compare",
+        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-08/dsh-agent-compare",
         "points": [
           {
             "date": "2026-11-03",
@@ -722,10 +726,14 @@
           {
             "date": "2026-12-07",
             "value": 8504
+          },
+          {
+            "date": "2026-12-08",
+            "value": 6962
           }
         ],
-        "checked_at": "2026-12-09T00:05:46+00:00",
-        "last_success_at": "2026-12-09T00:05:46+00:00"
+        "checked_at": "2026-12-09T12:45:31+00:00",
+        "last_success_at": "2026-12-09T12:45:31+00:00"
       }
     },
     "dsh-bug-gps": {
@@ -1121,7 +1129,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-07/skill-healthcheck",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-08/skill-healthcheck",
         "points": [
           {
             "date": "2026-10-23",
@@ -1306,10 +1314,14 @@
           {
             "date": "2026-12-07",
             "value": 1
+          },
+          {
+            "date": "2026-12-08",
+            "value": 4
           }
         ],
-        "checked_at": "2026-12-09T00:05:46+00:00",
-        "last_success_at": "2026-12-09T00:05:46+00:00"
+        "checked_at": "2026-12-09T12:45:31+00:00",
+        "last_success_at": "2026-12-09T12:45:31+00:00"
       }
     },
     "unremember": {
@@ -1537,7 +1549,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-07/unremember",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-08/unremember",
         "points": [
           {
             "date": "2026-10-23",
@@ -1722,10 +1734,14 @@
           {
             "date": "2026-12-07",
             "value": 0
+          },
+          {
+            "date": "2026-12-08",
+            "value": 2
           }
         ],
-        "checked_at": "2026-12-09T00:05:46+00:00",
-        "last_success_at": "2026-12-09T00:05:46+00:00"
+        "checked_at": "2026-12-09T12:45:31+00:00",
+        "last_success_at": "2026-12-09T12:45:31+00:00"
       }
     },
     "QGauss-AI": {
@@ -6377,5 +6393,5 @@
       }
     }
   },
-  "generated_at": "2026-12-09T00:05:46+00:00"
+  "generated_at": "2026-12-09T12:45:31+00:00"
 }
