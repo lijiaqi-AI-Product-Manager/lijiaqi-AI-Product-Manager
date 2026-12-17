@@ -681,7 +681,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-15/dsh-agent-compare",
+        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-16/dsh-agent-compare",
         "points": [
           {
             "date": "2026-11-03",
@@ -854,10 +854,14 @@
           {
             "date": "2026-12-15",
             "value": 1659
+          },
+          {
+            "date": "2026-12-16",
+            "value": 23208
           }
         ],
-        "checked_at": "2026-12-17T07:17:27+00:00",
-        "last_success_at": "2026-12-17T07:17:27+00:00"
+        "checked_at": "2026-12-17T18:25:40+00:00",
+        "last_success_at": "2026-12-17T18:25:40+00:00"
       }
     },
     "dsh-bug-gps": {
@@ -1317,7 +1321,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-15/skill-healthcheck",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-16/skill-healthcheck",
         "points": [
           {
             "date": "2026-10-23",
@@ -1534,10 +1538,14 @@
           {
             "date": "2026-12-15",
             "value": 1
+          },
+          {
+            "date": "2026-12-16",
+            "value": 21
           }
         ],
-        "checked_at": "2026-12-17T07:17:27+00:00",
-        "last_success_at": "2026-12-17T07:17:27+00:00"
+        "checked_at": "2026-12-17T18:25:40+00:00",
+        "last_success_at": "2026-12-17T18:25:40+00:00"
       }
     },
     "unremember": {
@@ -1797,7 +1805,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-15/unremember",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-16/unremember",
         "points": [
           {
             "date": "2026-10-23",
@@ -2014,10 +2022,14 @@
           {
             "date": "2026-12-15",
             "value": 0
+          },
+          {
+            "date": "2026-12-16",
+            "value": 6
           }
         ],
-        "checked_at": "2026-12-17T07:17:27+00:00",
-        "last_success_at": "2026-12-17T07:17:27+00:00"
+        "checked_at": "2026-12-17T18:25:40+00:00",
+        "last_success_at": "2026-12-17T18:25:40+00:00"
       }
     },
     "QGauss-AI": {
@@ -6893,5 +6905,5 @@
       }
     }
   },
-  "generated_at": "2026-12-17T07:17:27+00:00"
+  "generated_at": "2026-12-17T18:25:40+00:00"
 }
