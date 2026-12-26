@@ -44,6 +44,13 @@ export function tx(str, font, size, x, y, { anchor = 'start', track = 0, fill = 
   return out;
 }
 
+// 数字轮廓，给增长脚本更新卡片上的 Star 数，star 是数字后面的“Star”
+export function digits() {
+  const d = {}, w = {};
+  for (const c of '0123456789') { const t = tx(c, 'narrow', 100, 0, 0); d[c] = t.svg.match(/ d="([^"]+)"/)[1]; w[c] = +t.w.toFixed(1); }
+  return { d, w, star: tx('Star', 'narrow', 60, 0, 0).svg.match(/ d="([^"]+)"/)[1] };
+}
+
 // 流形官网已定稿的项目标，原样取用，不改比例
 const sym = JSON.parse(fs.readFileSync(new URL('./marks.json', import.meta.url), 'utf8'));
 let uid = 0;

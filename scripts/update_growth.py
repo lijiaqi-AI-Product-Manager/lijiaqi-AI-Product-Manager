@@ -18,6 +18,8 @@ CONFIG = ROOT / "data/growth-config.json"
 DATA = ROOT / "data/growth.json"
 ASSETS = ROOT / "assets/growth"
 READMES = [ROOT / "README.md", ROOT / "README.en.md"]
+CARDS = ROOT / "assets/profile/cards"
+DIGITS = ROOT / "scripts/profile-card/digits.json"
 ANONYMOUS = False
 
 
@@ -306,6 +308,30 @@ def sync_star_text(source, data):
     return re.sub(r"<!-- star:([A-Za-z0-9_.-]+) -->\d+<!-- /star -->", replace, source)
 
 
+def sync_star_card(source, data, digits):
+    """Redraw the outlined Star count on a project card; keep it when no total is known."""
+    def replace(match):
+        total = data.get("projects", {}).get(match[2], {}).get("stars", {}).get("total")
+        if total is None:
+            return match[0]
+        offset, paths = 0, []
+        for digit in str(total):
+            paths.append(f'<path transform="translate({offset:.1f} 0)" d="{digits["d"][digit]}"/>')
+            offset += digits["w"][digit]
+        paths.append(f'<path transform="translate({offset + 14:.1f} 0)" d="{digits["star"]}"/>')
+        return match[1] + "".join(paths) + "</g>"
+    return re.sub(r'(<g data-star="([A-Za-z0-9_.-]+)"[^>]*>).*?</g>', replace, source)
+
+
+def write_cards(data):
+    digits = json.loads(DIGITS.read_text(encoding="utf-8"))
+    for path in sorted(CARDS.glob("*.svg")):
+        source = path.read_text(encoding="utf-8")
+        updated = sync_star_card(source, data, digits)
+        if updated != source:
+            path.write_text(updated, encoding="utf-8", newline="\n")
+
+
 def write_readmes(data):
     for path in READMES:
         source = path.read_text(encoding="utf-8")
@@ -335,6 +361,7 @@ def main():
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_assets(config, data, args.today)
     write_readmes(data)
+    write_cards(data)
     return 1 if failures == sum(1 + bool(p.get("package")) for p in config["projects"]) else 0
 
 

@@ -57,6 +57,14 @@ class GrowthDataTests(unittest.TestCase):
         self.assertEqual(growth.sync_star_text(source, data),
                          "<!-- star:demo -->12<!-- /star --> Star, <!-- star:lost -->7<!-- /star --> Star, 10")
 
+    def test_star_card_redraws_count_and_keeps_it_when_unknown(self):
+        digits = {"d": {"1": "A", "2": "B"}, "w": {"1": 10, "2": 20}, "star": "S"}
+        source = '<g data-star="demo" fill="x"><path d="old"/></g><g data-star="lost"><path d="old"/></g><g><path d="art"/></g>'
+        result = growth.sync_star_card(source, {"projects": {"demo": {"stars": {"total": 12}}}}, digits)
+        self.assertEqual(result, '<g data-star="demo" fill="x"><path transform="translate(0.0 0)" d="A"/>'
+                         '<path transform="translate(10.0 0)" d="B"/><path transform="translate(44.0 0)" d="S"/></g>'
+                         '<g data-star="lost"><path d="old"/></g><g><path d="art"/></g>')
+
     def test_new_npm_package_is_pending_not_zero_downloads(self):
         with patch.object(growth, "fetch_json", return_value={"time": {"created": "2026-11-03T10:00:00Z"}}) as request:
             result = growth.collect_downloads({"registry": "npm", "name": "demo"}, date(2026, 11, 3), 90)

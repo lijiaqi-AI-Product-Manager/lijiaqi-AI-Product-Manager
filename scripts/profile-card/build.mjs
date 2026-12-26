@@ -1,4 +1,4 @@
-// 生成主页成员证和项目方标：在本目录 npm install 后运行 node build.mjs
+// 生成主页首屏的成员证：在本目录 npm install 后运行 node build.mjs
 // 需要 Windows 自带的 Noto Serif SC 与 Noto Sans SC；文字会转成轮廓，页面不加载字体
 import fs from 'node:fs';
 import { tx, mark, svg } from './lib.mjs';
@@ -6,12 +6,6 @@ const OUT = new URL('../../assets/profile/', import.meta.url);
 fs.mkdirSync(OUT, { recursive: true });
 const put = (n, s) => fs.writeFileSync(new URL(n, OUT), s);
 const INK = '#1F232A', BLUE = '#2B4FD8';
-
-const tiles = { flow: ['master', '#FFFFFF', '流形团队'], job: ['J23', '#F18A00', '求职同行'], bite: ['S2', '#F2B705', '一口零食站'], xiangcun: ['X22', '#B8321F', '湘村小灶'], tickbox: ['KG', '#8DC21F', '课格'], study: ['ST', '#C24FC9', '学习地图'], munity: ['M27', '#3D5945', 'MUNity'] };
-for (const [k, [id, c, n]] of Object.entries(tiles)) {
-  const own = k === 'flow';
-  put(`tile-${k}.svg`, svg(120, 120, n, `${n}的项目标`, `<rect x="1" y="1" width="118" height="118" rx="20" fill="${c}"${own ? ' stroke="#D0D7DE" stroke-width="2"' : ''}/>` + mark(id, 0, 0, 120, own ? INK : '#fff', own ? BLUE : '#fff')));
-}
 
 // 成员证：牌面与 manifolk.org 成员页正面一致，挂绳按阻尼摆动
 function badge(cx, top, k, uid) { // 内容与官网成员证正面一致
