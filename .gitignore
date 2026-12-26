@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .DS_Store
+scripts/profile-card/node_modules/
+scripts/profile-card/package-lock.json

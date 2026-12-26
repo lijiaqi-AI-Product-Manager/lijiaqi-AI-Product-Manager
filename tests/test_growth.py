@@ -51,6 +51,12 @@ class GrowthDataTests(unittest.TestCase):
             result = growth.collect_downloads({"registry": "pypi", "name": "demo"}, date(2026, 11, 4), 90)
         self.assertEqual(result["points"], [{"date": "2026-11-01", "value": 12}, {"date": "2026-11-03", "value": 18}])
 
+    def test_star_text_updates_only_known_markers(self):
+        source = "<!-- star:demo -->10<!-- /star --> Star, <!-- star:lost -->7<!-- /star --> Star, 10"
+        data = {"projects": {"demo": {"stars": {"total": 12}}, "lost": {"stars": {"status": "unavailable"}}}}
+        self.assertEqual(growth.sync_star_text(source, data),
+                         "<!-- star:demo -->12<!-- /star --> Star, <!-- star:lost -->7<!-- /star --> Star, 10")
+
     def test_new_npm_package_is_pending_not_zero_downloads(self):
         with patch.object(growth, "fetch_json", return_value={"time": {"created": "2026-11-03T10:00:00Z"}}) as request:
             result = growth.collect_downloads({"registry": "npm", "name": "demo"}, date(2026, 11, 3), 90)

@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "data/growth-config.json"
 DATA = ROOT / "data/growth.json"
 ASSETS = ROOT / "assets/growth"
+READMES = [ROOT / "README.md", ROOT / "README.en.md"]
 ANONYMOUS = False
 
 
@@ -297,6 +298,22 @@ def write_assets(config, data, today):
                     (directory / f"{kind}{suffix}.svg").write_text(image, encoding="utf-8")
 
 
+def sync_star_text(source, data):
+    """Fill the Star markers in profile copy; keep the old number when none is known."""
+    def replace(match):
+        total = data.get("projects", {}).get(match[1], {}).get("stars", {}).get("total")
+        return match[0] if total is None else f"<!-- star:{match[1]} -->{total}<!-- /star -->"
+    return re.sub(r"<!-- star:([A-Za-z0-9_.-]+) -->\d+<!-- /star -->", replace, source)
+
+
+def write_readmes(data):
+    for path in READMES:
+        source = path.read_text(encoding="utf-8")
+        updated = sync_star_text(source, data)
+        if updated != source:
+            path.write_text(updated, encoding="utf-8", newline="\n")
+
+
 def main():
     global ANONYMOUS
     parser = argparse.ArgumentParser(description=__doc__)
@@ -317,6 +334,7 @@ def main():
         DATA.parent.mkdir(parents=True, exist_ok=True)
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_assets(config, data, args.today)
+    write_readmes(data)
     return 1 if failures == sum(1 + bool(p.get("package")) for p in config["projects"]) else 0
 
 

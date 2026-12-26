@@ -2,7 +2,7 @@
 
 [中文](project-atlas.md) · **English** · [Bilingual profile](../README.md) · [English profile](../README.en.md)
 
-This guide covers the problems, audiences, features, technology, entry points and engineering lessons behind my public projects. The baseline review on **3 November 2026** covered 12 public repositories: eight product projects, three upstream forks and this profile. This is a dated review scope, not a current inventory of the account. AgentCompare notes were updated from current public documentation on 9 November 2026. AirStudy's implementation notes also draw on a local engineering review; its public repository does not contain the complete application.
+This guide covers the problems, audiences, features, technology, entry points and engineering lessons behind my public projects. The baseline review on **3 November 2026** covered 12 public repositories: eight product projects, three upstream forks and this profile. This is a dated review scope, not a current inventory of the account. AgentCompare and job_radar notes were updated from their public documentation on 26 December 2026. AirStudy's implementation notes also draw on a local engineering review; its public repository does not contain the complete application.
 
 | Project | Purpose | Main technology |
 | :--- | :--- | :--- |
@@ -12,7 +12,7 @@ This guide covers the problems, audiences, features, technology, entry points an
 | [BugGPS](#bug-gps) | Record a browser bug and verify its fix by replay | JavaScript, Playwright, Git, DSH |
 | [skill-healthcheck](#skill-healthcheck) | Diagnose skills that silently stopped working | TypeScript, Git, YAML, local session evidence |
 | [unremember](#unremember) | Selective, reversible forgetting for local agents | TypeScript, JSONL, Zstandard, SHA-256 |
-| [Xiangcun Xiaozhao](#xiangcun) | Connect restaurant ordering, kitchen and accounting workflows | React, TypeScript, Hono, SQLite, SSE |
+| [Xiangcun Xiaozao](#xiangcun) | Connect restaurant ordering, kitchen and accounting workflows | React, TypeScript, Hono, SQLite, SSE |
 | [AirStudy](#airstudy) | An Android focus experience structured as a flight | Kotlin, View/XML, Room, Hilt, DataStore, Ktor |
 
 <a id="job-radar"></a>
@@ -64,13 +64,13 @@ Open `http://127.0.0.1:9520/setup`, use the local installation credential to cre
 
 **Problem and audience.** Developers, product builders and designers need to compare answers and implementations under the same task, inspect the results and choose what to keep.
 
-**What it does.** This DeepSeek Harness plugin compares 2–4 answers, files or runnable web pages in the main conversation. Set models and styles, compare blind or openly, then review changes before adopting or saving a result. TypeScript and React connect settings, isolated candidates, live previews and conversation memory. A Git project starts candidates from a shared baseline; a plain folder can start empty and save the choice into a new subfolder.
+**What it does.** This DeepSeek Harness plugin compares 2–6 answers, files or runnable web pages in the main conversation. Set models and styles, compare blind or openly, then review changes before adopting or saving a result. TypeScript and React connect settings, isolated candidates, live previews and conversation memory. A Git project starts candidates from a shared baseline; a plain folder can start empty and save the choice into a new subfolder.
 
 **Getting started.** Install dsh-agent-compare through the DSH Desktop Plugins page, or follow the [Web-profile instructions](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/README.en.md#install). Click A|B in the composer, choose the number of versions and comparison settings, and send a task. Read answers and files or try the pages before choosing; inspect the target and changes before confirming adoption.
 
 **Engineering lessons.** The initial source review covered shared baselines, bound acceptance files, concurrent edits, adoption rehearsal, persistent recovery records and ownership-checked cleanup. Current features also keep comparison results in the owning conversation and allow an explicit choice of shared context. Model output quality and runtime support still need their own evidence.
 
-**Scope.** Current documentation covers answers and files from any folder, plus Vite, Node and static-site previews in Git roots or subfolders. Content comparison does not establish arbitrary-language execution or functional coverage. Login, shared backends and external databases need separate validation; host isolation has platform-specific limits. Feature notes updated from public documentation on 9 November 2026; the engineering history retains its earlier review basis. [Repository](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) · [Detailed Chinese notes](projects/agent-compare.md)
+**Scope.** Current documentation covers answers and files from any folder, plus Vite, Node and static-site previews in Git roots or subfolders. Content comparison does not establish arbitrary-language execution or functional coverage. Login, shared backends and external databases need separate validation; host isolation has platform-specific limits. Feature notes updated from public documentation on 26 December 2026; the engineering history retains its earlier review basis. [Repository](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) · [Detailed Chinese notes](projects/agent-compare.md)
 
 <a id="bug-gps"></a>
 
@@ -135,7 +135,7 @@ Inspect the plan, then use `apply <plan-id> --yes`. Verify on a fork with `verif
 
 <a id="xiangcun"></a>
 
-## Xiangcun Xiaozhao
+## Xiangcun Xiaozao
 
 **Problem and audience.** Independent restaurants need customer ordering, kitchen operations, stored-value accounts and financial records to follow consistent rules. Brand configuration makes the code reusable beyond one restaurant.
 
