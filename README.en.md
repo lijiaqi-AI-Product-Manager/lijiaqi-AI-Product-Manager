@@ -49,10 +49,10 @@ Recorded in a test host with sample data and a Chinese interface; it does not sh
 
 **Open source**
 
-**[AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)** · <!-- star:dsh-agent-compare -->656<!-- /star --> Star<br>
+**[AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)** · <!-- star:dsh-agent-compare -->672<!-- /star --> Star<br>
 Write one request in DeepSeek Harness and compare 2–6 answers, files or live web pages side by side. Choose blind or openly, then review changes before they reach your project. [Install](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/README.en.md#install) · [Notes](docs/project-atlas.en.md#agent-compare)
 
-**[Job Radar](https://github.com/lijiaqi-AI-Product-Manager/job_radar)** · <!-- star:job_radar -->132<!-- /star --> Star<br>
+**[Job Radar](https://github.com/lijiaqi-AI-Product-Manager/job_radar)** · <!-- star:job_radar -->133<!-- /star --> Star<br>
 Ask in plain language for Chinese graduate recruitment, internships, experienced-hire jobs and recruitment calendars. More than 370,000 job records, each traceable to its source. [Get started](https://github.com/lijiaqi-AI-Product-Manager/job_radar/blob/main/README.en.md) · [Notes](docs/project-atlas.en.md#job-radar)
 
 **[BugGPS](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps)**<br>
