@@ -192,120 +192,120 @@
           },
           {
             "date": "2026-12-03",
-            "value": 121
+            "value": 120
           },
           {
             "date": "2026-12-04",
-            "value": 121
+            "value": 120
           },
           {
             "date": "2026-12-05",
-            "value": 122
+            "value": 121
           },
           {
             "date": "2026-12-06",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-07",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-08",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-09",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-10",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-11",
-            "value": 124
+            "value": 123
           },
           {
             "date": "2026-12-12",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-13",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-14",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-15",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-16",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-17",
-            "value": 125
+            "value": 124
           },
           {
             "date": "2026-12-18",
-            "value": 127
+            "value": 126
           },
           {
             "date": "2026-12-19",
-            "value": 127
+            "value": 126
           },
           {
             "date": "2026-12-20",
-            "value": 128
+            "value": 127
           },
           {
             "date": "2026-12-21",
-            "value": 129
+            "value": 128
           },
           {
             "date": "2026-12-22",
-            "value": 130
+            "value": 129
           },
           {
             "date": "2026-12-23",
-            "value": 131
+            "value": 130
           },
           {
             "date": "2026-12-24",
-            "value": 131
+            "value": 130
           },
           {
             "date": "2026-12-25",
-            "value": 132
+            "value": 131
           },
           {
             "date": "2026-12-26",
-            "value": 132
+            "value": 131
           },
           {
             "date": "2026-12-27",
-            "value": 132
+            "value": 131
           },
           {
             "date": "2026-12-28",
-            "value": 133
+            "value": 132
           },
           {
             "date": "2026-12-29",
-            "value": 134
+            "value": 133
           },
           {
             "date": "2026-12-30",
-            "value": 134
+            "value": 133
           }
         ],
-        "total": 134,
-        "checked_at": "2026-12-30T07:54:04+00:00",
-        "last_success_at": "2026-12-30T07:54:04+00:00"
+        "total": 133,
+        "checked_at": "2026-12-30T20:13:56+00:00",
+        "last_success_at": "2026-12-30T20:13:56+00:00"
       },
       "downloads": {
         "status": "ok",
@@ -824,20 +824,20 @@
           },
           {
             "date": "2026-12-29",
-            "value": 700
+            "value": 701
           },
           {
             "date": "2026-12-30",
-            "value": 700
+            "value": 707
           }
         ],
-        "total": 700,
-        "checked_at": "2026-12-30T07:54:04+00:00",
-        "last_success_at": "2026-12-30T07:54:04+00:00"
+        "total": 707,
+        "checked_at": "2026-12-30T20:13:56+00:00",
+        "last_success_at": "2026-12-30T20:13:56+00:00"
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-28/dsh-agent-compare",
+        "source": "https://api.npmjs.org/downloads/range/2026-11-03:2026-12-29/dsh-agent-compare",
         "points": [
           {
             "date": "2026-11-03",
@@ -1062,10 +1062,14 @@
           {
             "date": "2026-12-28",
             "value": 28199
+          },
+          {
+            "date": "2026-12-29",
+            "value": 21166
           }
         ],
-        "checked_at": "2026-12-30T07:54:04+00:00",
-        "last_success_at": "2026-12-30T07:54:04+00:00"
+        "checked_at": "2026-12-30T20:13:56+00:00",
+        "last_success_at": "2026-12-30T20:13:56+00:00"
       }
     },
     "dsh-bug-gps": {
@@ -1629,7 +1633,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-28/skill-healthcheck",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-29/skill-healthcheck",
         "points": [
           {
             "date": "2026-10-23",
@@ -1898,10 +1902,14 @@
           {
             "date": "2026-12-28",
             "value": 39
+          },
+          {
+            "date": "2026-12-29",
+            "value": 30
           }
         ],
-        "checked_at": "2026-12-30T07:54:04+00:00",
-        "last_success_at": "2026-12-30T07:54:04+00:00"
+        "checked_at": "2026-12-30T20:13:56+00:00",
+        "last_success_at": "2026-12-30T20:13:56+00:00"
       }
     },
     "unremember": {
@@ -2213,7 +2221,7 @@
       },
       "downloads": {
         "status": "ok",
-        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-28/unremember",
+        "source": "https://api.npmjs.org/downloads/range/2026-10-23:2026-12-29/unremember",
         "points": [
           {
             "date": "2026-10-23",
@@ -2482,10 +2490,14 @@
           {
             "date": "2026-12-28",
             "value": 18
+          },
+          {
+            "date": "2026-12-29",
+            "value": 19
           }
         ],
-        "checked_at": "2026-12-30T07:54:04+00:00",
-        "last_success_at": "2026-12-30T07:54:04+00:00"
+        "checked_at": "2026-12-30T20:13:56+00:00",
+        "last_success_at": "2026-12-30T20:13:56+00:00"
       }
     },
     "QGauss-AI": {
@@ -7725,5 +7737,5 @@
       }
     }
   },
-  "generated_at": "2026-12-30T07:54:04+00:00"
+  "generated_at": "2026-12-30T20:13:56+00:00"
 }

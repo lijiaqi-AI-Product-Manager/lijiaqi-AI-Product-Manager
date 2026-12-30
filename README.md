@@ -45,11 +45,11 @@ I handle product, design and iteration, and build and test with AI assistance. I
 
 **开源**
 
-**[AgentCompare 鲸挑细选](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)**　<!-- star:dsh-agent-compare -->700<!-- /star --> Star<br>
+**[AgentCompare 鲸挑细选](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)**　<!-- star:dsh-agent-compare -->707<!-- /star --> Star<br>
 在 DeepSeek Harness 里写一次需求，并排看 2–6 版回答、文件或可操作的网页。可以盲选，写入项目前先审查改动。<br>
 <sub>Compare 2–6 answers, files or live pages, then review changes before applying them.</sub>
 
-**[Job Radar](https://github.com/lijiaqi-AI-Product-Manager/job_radar)**　<!-- star:job_radar -->134<!-- /star --> Star<br>
+**[Job Radar](https://github.com/lijiaqi-AI-Product-Manager/job_radar)**　<!-- star:job_radar -->133<!-- /star --> Star<br>
 用一句话查中国的校招、实习、社招和招聘日历，收录 37 万多条岗位记录，每条都能查到来源。<br>
 <sub>Search 370,000+ Chinese job records in plain language, with sources.</sub>
 
