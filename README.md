@@ -45,7 +45,7 @@ I handle product, design and iteration, and build and test with AI assistance. I
 
 **开源**
 
-**[AgentCompare 鲸挑细选](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)**　<!-- star:dsh-agent-compare -->722<!-- /star --> Star<br>
+**[AgentCompare 鲸挑细选](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare)**　<!-- star:dsh-agent-compare -->728<!-- /star --> Star<br>
 在 DeepSeek Harness 里写一次需求，并排看 2–6 版回答、文件或可操作的网页。可以盲选，写入项目前先审查改动。<br>
 <sub>Compare 2–6 answers, files or live pages, then review changes before applying them.</sub>
 
